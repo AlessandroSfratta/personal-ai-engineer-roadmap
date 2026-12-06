@@ -1,0 +1,61 @@
+# macOS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Secrets - never publish
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.token
+secrets/
+
+# Generated artifacts
+dist/
+build/
+tmp/
+temp/
+exports/
+scratch/
+agent-scratch/
+.codex/
+.agent/
+
+# Private-only roadmap material - never publish in this repo
+ai-ml-interview-prep-guide.md
+*interview-prep*.md
+*.private.md
+README-private.md
+private/
+personal/
+personal-notes/
+private-notes/
+notes-private/
+drafts-private/
+study-notes-private/
+road-map-completa.md
+cert-checklist.md
+certification-plan.md
+docs/progressi-percorsi/
+output/cv/
+*.bundle
+/15-ai-engineering-projects-guide*.md
+/ai-engineer-roadmap/15-ai-engineering-projects-guide*.md
