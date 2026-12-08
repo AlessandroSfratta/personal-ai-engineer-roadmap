@@ -144,7 +144,7 @@ Le cinque componenti della scheda 22 coprono l’intero servizio:
 
 - <a id="step-22-a"></a>**22.A · Architettura applicativa.** Separare recupero, generazione, stato e controlli di accesso.
 - <a id="step-22-b"></a>**22.B · Ottimizzazione dell’inferenza.** Confrontare modelli, caching e batching usando costo, memoria e latenza.
-- <a id="step-22-c"></a>**22.C · Valutazione e test.** Eseguire casi di regressione e analizzare tracce e risposte errate.
+- <a id="step-22-c"></a>**22.C · Valutazione e test.** Eseguire casi di regressione e analizzare tracce e risposte errate. Dopo RAG e agenti, seguire [AI Evals Full Course, Marina Wyss](https://www.youtube.com/watch?v=yeigEJPhag0) e applicare i sette moduli alla suite del progetto. [Programma e materiali](MATERIALI.md#ai-evals-marina-wyss).
 - <a id="step-22-d"></a>**22.D · Sicurezza, privacy ed etica.** Verificare permessi, provenienza dei dati e gestione degli output sensibili.
 - <a id="step-22-e"></a>**22.E · Feedback degli utenti.** Trasformare segnalazioni riproducibili in casi di test e verificare le correzioni.
 

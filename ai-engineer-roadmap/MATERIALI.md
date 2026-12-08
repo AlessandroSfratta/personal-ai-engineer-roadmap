@@ -20,6 +20,26 @@ Per studiare una singola area, la tabella indica una risorsa da aprire e un risu
 | <a id="area-12"></a>[12 · Cloud, GPU e training distribuito](./ai-engineer-roadmap.md#area-12) | Esaminare le alternative per distribuire l’addestramento. [PyTorch Distributed](https://docs.pytorch.org/tutorials/beginner/dist_overview.html) | Sullo stesso carico, confrontare il tempo per epoca e la memoria usata con una e più GPU. Esplicitare hardware, dimensione del batch e costo del confronto. |
 | <a id="area-13"></a>[13 · Edge AI, robotica e simulazione](./ai-engineer-roadmap.md#area-13) | Esplorare ambienti e simulazione per robot. [NVIDIA Isaac Lab](https://isaac-sim.github.io/IsaacLab/main/index.html) | Definire il successo di un compito in simulazione. Ripeterlo con condizioni iniziali diverse e registrare i fallimenti. Per l’inferenza su dispositivo, misurare latenza e memoria sull’hardware scelto. |
 
+<a id="ai-evals-marina-wyss"></a>
+
+## AI Evals Full Course — Area 9, Step 22.C
+
+[Videolezione di Marina Wyss](https://www.youtube.com/watch?v=yeigEJPhag0) · [Guida ufficiale](https://www.marinawyss.com/blog/ai-evals-course) · [Repository degli esercizi](https://github.com/MarinaWyss/evaluating-ai-systems).
+
+Il video dura **1:09:51**. Si studia integralmente dopo le basi Python/API, RAG e tool calling/agenti, prima di consolidare la suite di regressione del proprio progetto. Le valutazioni di base sui prompt rimangono già previste nell'Area 6.
+
+| Modulo | Inizio | Cosa verificare |
+| --- | --- | --- |
+| Introduzione e **Why AI is hard to evaluate** | 00:00; modulo 03:16 | Definire successo e fallimento del caso d'uso. |
+| **Error analysis** | 11:15 | Raggruppare errori a partire dalle tracce. |
+| **The rubric and the eval suite** | 21:44 | Costruire rubrica, esempi annotati e controlli ripetibili. |
+| **Component-level evals** | 31:43 | Distinguere errori di retrieval, risposta e tool calling. |
+| **LLM judges you can trust** | 40:50 | Confrontare judge ed etichette umane; analizzare disaccordi e separare sviluppo e test. |
+| **Multi-agent systems in production** | 50:36 | Analizzare routing, handoff e percorso complessivo. |
+| **Improving the app** | 1:01:07 | Confrontare una modifica sugli stessi casi e controllare le regressioni. |
+
+**Pratica:** seguire setup ed esercizi 1–12 del README, poi riusare i criteri sul RAG/agente già costruito. Conservare revisione del codice, configurazione, annotazioni e confronto prima/dopo. Gran parte del materiale usa tracce curate e log sintetici senza chiavi API. Le parti con chiamate reali, incluso il proprio judge, richiedono un modello e un budget; leggere una run registrata non dimostra l'esecuzione di una valutazione propria. Il titolo sulla domanda lavorativa del 2027 è promozionale. Metadati, capitoli e materiali associati sono stati consultati; il contenuto audiovisivo non è stato visionato integralmente.
+
 ## Percorsi che attraversano più aree
 
 | Percorso | Come si collega ai laboratori |
