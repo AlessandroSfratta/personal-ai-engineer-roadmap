@@ -50,8 +50,8 @@ Partire da una soluzione di riferimento e verificare su dati separati se il mode
 | --- | --- |
 | <a id="step-6"></a>**6 · Modello di riferimento** | Addestrare una baseline riproducibile per classificazione o regressione e scegliere metriche coerenti con il problema. |
 | <a id="step-7"></a>**7 · Valutazione dei modelli** | Confrontare i risultati con validazione incrociata e analisi degli errori. Riconoscere sbilanciamento e contaminazione tra train e test. |
-| <a id="step-7-5"></a>**7.5 · Qualità del dataset** | Controllare provenienza, etichette, duplicati e suddivisioni dei dati. Produrre un rapporto di qualità. |
-| <a id="step-8"></a>**8 · Identificazione della lingua** | Costruire un classificatore di testi e riportare errori e metriche per lingua. |
+| <a id="step-7-5"></a>**7.5 · Qualità del dataset** | Controllare provenienza, etichette, duplicati e suddivisioni dei dati. Produrre un rapporto di qualità. Applicare i [test sui dati](MATERIALI.md#ml-dati) e confrontare tre metodi di [previsione temporale](MATERIALI.md#ml-serie-temporali). |
+| <a id="step-8"></a>**8 · Identificazione della lingua** | Costruire un classificatore di testi e riportare errori e metriche per lingua. [Misurare la qualità per lunghezza del testo e verificare il comportamento del modello](MATERIALI.md#ml-lingua). |
 
 <a id="area-03"></a>
 
@@ -62,7 +62,7 @@ Rendere utilizzabile una previsione da un’altra applicazione e documentare cos
 | Scheda | Risultato da verificare |
 | --- | --- |
 | <a id="step-9"></a>**9 · API REST per modelli** | Definire input e output di un servizio FastAPI. Testare la previsione, gli input errati e il controllo di salute. |
-| <a id="step-10"></a>**10 · Distribuzione del servizio** | Creare un’immagine Docker, eseguire i test di avvio e documentare rilascio, log e ripristino. |
+| <a id="step-10"></a>**10 · Distribuzione del servizio** | Creare un’immagine Docker, eseguire i test di avvio e documentare rilascio, log e ripristino. [Versionare il modello e monitorare i dati in ingresso](MATERIALI.md#ml-rilascio). |
 | <a id="step-10-5"></a>**10.5 · Infrastruttura per ML** | Collegare CPU, GPU, memoria, rete e storage al carico di inferenza. Confrontare tempi e utilizzo delle risorse. |
 
 <a id="area-04"></a>
@@ -112,7 +112,7 @@ Recuperare passaggi pertinenti e usarli per rispondere con fonti. Misurare separ
 | Scheda | Risultato da verificare |
 | --- | --- |
 | <a id="step-19"></a>**19 · Ricerca semantica** | Confrontare ricerca lessicale BM25, vettoriale e ibrida. Misurare quante fonti pertinenti compaiono fra i primi risultati. |
-| <a id="step-20"></a>**20 · Assistente documentale con fonti** | Dividere i documenti in passaggi, indicizzarli, riordinare i risultati e verificare citazioni, astensioni e permessi di accesso. |
+| <a id="step-20"></a>**20 · Assistente documentale con fonti** | Dividere i documenti in passaggi, indicizzarli, riordinare i risultati e verificare citazioni, astensioni e permessi di accesso. [Riprendere un’importazione interrotta senza duplicare i passaggi](MATERIALI.md#rag-ripresa). |
 
 <a id="area-08"></a>
 
@@ -122,7 +122,7 @@ Passare da una singola chiamata a un modello a un flusso che usa strumenti, mant
 
 | Scheda | Risultato da verificare |
 | --- | --- |
-| <a id="step-21"></a>**21 · Agenti e flussi multimodali** | Modellare stato e strumenti con LangGraph. Verificare errori degli strumenti, recupero, intervento umano e limiti di latenza per testo, audio o immagini. |
+| <a id="step-21"></a>**21 · Agenti e flussi multimodali** | Modellare stato e strumenti con LangGraph. Verificare errori degli strumenti, recupero, intervento umano e limiti di latenza per testo, audio o immagini. [Calibrare la soglia per passare una richiesta a una persona](MATERIALI.md#agenti-soglia). |
 
 <a id="area-09"></a>
 

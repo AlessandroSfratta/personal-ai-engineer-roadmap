@@ -38,6 +38,15 @@ I numeri del portfolio identificano le tappe di consegna. Alcune alimentano più
 | [10.5 · Infrastruttura](./ai-engineer-roadmap.md#step-10-5) | Disegnare il percorso di un carico di inferenza attraverso CPU, GPU, memoria, rete e storage. Misurare utilizzo e latenza sul carico dichiarato. Annotare i vincoli di alimentazione e raffreddamento quando si dimensiona un ambiente GPU. |
 | [11 · SQL](./ai-engineer-roadmap.md#step-11) · [12 · Analisi vendite](./ai-engineer-roadmap.md#step-12) · [13 · NoSQL](./ai-engineer-roadmap.md#step-13) | Verificare granularità, join, aggregazioni e funzioni finestra su dati dimostrativi. Leggere il piano di esecuzione e documentare i denominatori dei KPI. Ripetere i controlli su documenti semi-strutturati con una pipeline ETL che gestisca valori mancanti, schema e duplicati. |
 
+### Prove sui dati e sul classificatore di lingua
+
+| Scheda | Prova da riprodurre |
+| --- | --- |
+| [7.5 · Test sui dati](MATERIALI.md#ml-dati) | Partire da un campione valido, poi introdurre un difetto alla volta. Conservare per ogni caso il controllo fallito e il messaggio che identifica il problema. |
+| [7.5 · Previsione temporale](MATERIALI.md#ml-serie-temporali) | Disegnare le finestre temporali e addestrare ogni modello solo sul passato. Confrontare gli errori a parità di orizzonte e descrivere un caso in cui la previsione stagionale è competitiva o fallisce. |
+| [8 · Valutazione di Language ID](MATERIALI.md#ml-lingua) | Riportare la numerosità dei gruppi e gli errori prima e dopo una modifica. Fissare prima del test quale regressione impedirebbe il rilascio. |
+| [10 · Monitoraggio del servizio](MATERIALI.md#ml-rilascio) | Conservare gli identificativi della versione servita e documentare nel manuale operativo come indagare una variazione dei dati e quando ripristinare il modello precedente. |
+
 ### Laboratori tabellari e di visione
 
 Si sceglie una variante in funzione del compito che si vuole approfondire. I laboratori su temi sanitari usano dati pubblici o sintetici per esercitazioni di ricerca. Le metriche descrivono il campione studiato.
@@ -66,6 +75,8 @@ Si sceglie una variante in funzione del compito che si vuole approfondire. I lab
 
 | Laboratorio pianificato | Estensione e verifica |
 | --- | --- |
+| [20 · Ripresa dell’indicizzazione](MATERIALI.md#rag-ripresa) | In Ask My Docs simulare un’interruzione, ripartire e accorciare un documento. Verificare che gli identificativi e i contenuti coincidano con quelli di un indice ricostruito da zero. Contare duplicati, frammenti obsoleti e ricalcoli separatamente. |
+| [21 · Calibrazione del router](MATERIALI.md#agenti-soglia) | Confrontare l’instradamento sempre automatico con la soglia fissata sui dati di calibrazione. Sul test finale riportare errore di calibrazione, copertura, accuratezza dei casi automatici e invii a una persona. Documentare anche l’eventuale assenza di una soglia adeguata. |
 | **LAB-NOTES · Riassunto di note sintetiche** | Preparare riferimenti alle frasi sorgente, confrontare un riassunto estrattivo e uno generato. Annotare omissioni, aggiunte, cifre e negazioni alterate. Conservare gli errori come casi di regressione. [Step 14](./ai-engineer-roadmap.md#step-14) · [Step 17](./ai-engineer-roadmap.md#step-17) |
 | **LAB-MEDGEMMA · Local MedGemma Assistant** | Estendere la Local SLM App con MedGemma, Ollama e Open WebUI. Confrontare i risultati testuali con due modelli generalisti sul corpus sintetico, verificare il caricamento di un’immagine didattica e misurare memoria e latenza offline. [Step 15](./ai-engineer-roadmap.md#step-15) |
 | **LAB-GUARDRAILS · Enterprise RAG Guardrails** | Estendere Ask My Docs con permessi verificati lato server prima del recupero dei documenti. Su ruoli e documenti fittizi controllare il contesto ammesso, le citazioni, l’oscuramento degli identificatori e la risposta di ripiego. Misurare errori dei filtri e latenza aggiunta. [Step 22](./ai-engineer-roadmap.md#step-22) |
