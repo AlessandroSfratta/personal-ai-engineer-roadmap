@@ -35,6 +35,15 @@ I moduli si svolgono negli step indicati. Made With ML accompagna lo stesso clas
 
 Per Made With ML si adattano le prove al progetto locale. Il tutorial RAG usa embedding simulati nelle sezioni selezionate. Il notebook del router usa Banking77 e un modello locale. Per applicarlo a un altro dominio occorre ricalibrare la soglia su esempi pertinenti.
 
+<a id="looped-transformers"></a>
+
+## Profondità ricorrente e attenzione ibrida · Step 15 e 22.B
+
+Dopo il Transformer di base, la generazione autoregressiva e la KV cache, leggere la [rassegna di Sebastian Raschka del 19 dicembre 2026](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4). Usare i due esperimenti per rispondere a domande diverse.
+
+- **[Step 15](ai-engineer-roadmap.md#step-15) · Quali pesi si riusano?** Disegnare il blocco ripetuto di Inkling 2 Mini. A parità di profondità effettiva, confrontare pesi condivisi e strati distinti. Usare la [tabella 3 di Saunshi et al.](https://arxiv.org/pdf/2502.17416) per spiegare perché i risultati dipendono dal compito. Per Qwen4 distinguere lo stato ricorrente di Gated DeltaNet dall’attenzione sparsa.
+- **[Step 22.B](ai-engineer-roadmap.md#step-22-b) · Quanto costa un passaggio?** Riusare i dati pubblicati. Calcolare i millisecondi per token per uno, due e tre passaggi di Inkling. Per Qwen4 confrontare memoria di picco e velocità con due modalità di caricamento della tabella di n-grammi. Annotare hardware, quantizzazione e condizioni di misura.
+
 <a id="ai-evals-marina-wyss"></a>
 
 ## AI Evals Full Course — Area 9, Step 22.C

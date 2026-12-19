@@ -48,7 +48,7 @@ Partire da una soluzione di riferimento e verificare su dati separati se il mode
 
 | Scheda | Risultato da verificare |
 | --- | --- |
-| <a id="step-6"></a>**6 · Modello di riferimento** | Addestrare una baseline riproducibile per classificazione o regressione e scegliere metriche coerenti con il problema. |
+| <a id="step-6"></a>**6 · Modello di riferimento** | Addestrare una baseline riproducibile per classificazione o regressione e scegliere metriche coerenti con il problema. Distinguere capacità specifiche, AGI e superintelligenza, separando risultati osservati e ipotesi. |
 | <a id="step-7"></a>**7 · Valutazione dei modelli** | Confrontare i risultati con validazione incrociata e analisi degli errori. Riconoscere sbilanciamento e contaminazione tra train e test. |
 | <a id="step-7-5"></a>**7.5 · Qualità del dataset** | Controllare provenienza, etichette, duplicati e suddivisioni dei dati. Produrre un rapporto di qualità. Applicare i [test sui dati](MATERIALI.md#ml-dati) e confrontare tre metodi di [previsione temporale](MATERIALI.md#ml-serie-temporali). |
 | <a id="step-8"></a>**8 · Identificazione della lingua** | Costruire un classificatore di testi e riportare errori e metriche per lingua. [Misurare la qualità per lunghezza del testo e verificare il comportamento del modello](MATERIALI.md#ml-lingua). |
@@ -85,7 +85,7 @@ Scegliere tra modello locale, modello via API e adattamento sui dati del compito
 
 | Scheda | Risultato da verificare |
 | --- | --- |
-| <a id="step-15"></a>**15 · Fondamenti e scelta dei modelli** | Studiare attenzione, tokenizzazione e inferenza. Confrontare piccoli modelli locali con Ollama e motivare una scelta. |
+| <a id="step-15"></a>**15 · Fondamenti e scelta dei modelli** | Studiare attenzione, tokenizzazione e inferenza. Confrontare piccoli modelli locali con Ollama e motivare una scelta. Verificare il recupero di un dato in contesti lunghi. [Transformer a profondità ricorrente e attenzione ibrida](MATERIALI.md#looped-transformers). |
 | <a id="step-15-5"></a>**15.5 · Adattamento con Hugging Face** | Partire da una baseline e valutare SFT con LoRA o QLoRA. Approfondire DPO con dati di preferenza, distillazione e transfer learning per la visione. |
 
 <a id="area-06"></a>
@@ -98,7 +98,7 @@ Portare un modello linguistico dentro un’applicazione. Verificare le risposte 
 | --- | --- |
 | <a id="step-15-6"></a>**15.6 · Strategia e caso d’uso** | Formulare l’ipotesi di valore, confrontare alternative e scegliere una soglia per valutare il pilota. |
 | <a id="step-16"></a>**16 · Integrazione di modelli via API** | Gestire timeout, limiti di richiesta, costi e risposte strutturate con esempi riproducibili. |
-| <a id="step-17"></a>**17 · Prompt e valutazione** | Versionare i prompt, confrontarli sullo stesso campione e classificare gli errori. |
+| <a id="step-17"></a>**17 · Prompt e valutazione** | Versionare i prompt, confrontarli sullo stesso campione e classificare gli errori. Verificare la priorità delle istruzioni e separare i comandi dai dati ricevuti. |
 | <a id="step-14"></a>**14 · Estrazione strutturata e privacy** | Preparare un corpus sintetico, estrarre campi da testi e controllare validità dello schema e fedeltà all’originale. |
 | <a id="step-18"></a>**18 · Applicazione di domande e risposte** | Collegare interfaccia e modello. Verificare le risposte su casi attesi, ambigui e fuori ambito. |
 | <a id="step-18-5"></a>**18.5 · Adozione** | Definire responsabilità, valutazione del pilota e condizioni per estendere il servizio. |
@@ -122,7 +122,7 @@ Passare da una singola chiamata a un modello a un flusso che usa strumenti, mant
 
 | Scheda | Risultato da verificare |
 | --- | --- |
-| <a id="step-21"></a>**21 · Agenti e flussi multimodali** | Modellare stato e strumenti con LangGraph. Verificare errori degli strumenti, recupero, intervento umano e limiti di latenza per testo, audio o immagini. [Calibrare la soglia per passare una richiesta a una persona](MATERIALI.md#agenti-soglia). |
+| <a id="step-21"></a>**21 · Agenti e flussi multimodali** | Modellare stato e strumenti con LangGraph. Verificare errori degli strumenti, recupero, intervento umano e limiti di latenza per testo, audio o immagini. [Calibrare la soglia per passare una richiesta a una persona](MATERIALI.md#agenti-soglia). Distinguere automazioni persistenti e decisioni affidate al modello. |
 
 <a id="area-09"></a>
 
@@ -142,8 +142,8 @@ Individuare regressioni prima del rilascio e ricostruire un errore in esecuzione
 
 Le cinque componenti della scheda 22 coprono l’intero servizio:
 
-- <a id="step-22-a"></a>**22.A · Architettura applicativa.** Separare recupero, generazione, stato e controlli di accesso.
-- <a id="step-22-b"></a>**22.B · Ottimizzazione dell’inferenza.** Confrontare modelli, caching e batching usando costo, memoria e latenza.
+- <a id="step-22-a"></a>**22.A · Architettura applicativa.** Separare recupero, generazione, stato e controlli di accesso. Verificare che un flusso avviato da webhook riparta dopo un errore senza duplicare le operazioni.
+- <a id="step-22-b"></a>**22.B · Ottimizzazione dell’inferenza.** Confrontare modelli, caching e batching usando costo, memoria e latenza. [Interpretare le misure di Inkling 2 Mini e Qwen4](MATERIALI.md#looped-transformers) alla luce delle condizioni di prova.
 - <a id="step-22-c"></a>**22.C · Valutazione e test.** Eseguire casi di regressione e analizzare tracce e risposte errate. Dopo RAG e agenti, seguire [AI Evals Full Course, Marina Wyss](https://www.youtube.com/watch?v=yeigEJPhag0) e applicare i sette moduli alla suite del progetto. [Programma e materiali](MATERIALI.md#ai-evals-marina-wyss).
 - <a id="step-22-d"></a>**22.D · Sicurezza, privacy ed etica.** Verificare permessi, provenienza dei dati e gestione degli output sensibili.
 - <a id="step-22-e"></a>**22.E · Feedback degli utenti.** Trasformare segnalazioni riproducibili in casi di test e verificare le correzioni.
